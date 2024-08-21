@@ -1,0 +1,3 @@
+Experience the ancient wisdom of Ayurveda in Los Angeles at FITNESSFUELHUB. Our wellness center offers personalized Ayurvedic treatments, including detox programs, herbal therapies, and lifestyle consultations, all tailored to restore balance and vitality. Whether you're seeking relaxation or holistic healing, FITNESSFUELHUB is your destination for authentic Ayurvedic care. 
+For more information please visit:
+[https://fitnessfuelhub.com/](https://fitnessfuelhub.com/)
